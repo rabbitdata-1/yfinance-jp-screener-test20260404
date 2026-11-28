@@ -45507,3 +45507,83 @@
 2026-11-28 01:13:15,008 - INFO - 進捗: 1000/1000 銘柄処理済み
 2026-11-28 01:13:15,046 - INFO - 📄 Part CSV出力: Export/20261128_2.csv
 2026-11-28 01:13:15,104 - INFO - 📊 結合CSV出力: Export/20261128_combined.csv
+2026-11-28 01:14:39,841 - INFO - yfinance version: 1.8.0
+2026-11-28 01:15:04,982 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 6096.T"}}}
+2026-11-28 01:15:05,443 - ERROR - $6096.T: No data found, symbol may be delisted
+2026-11-28 01:15:56,150 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 6173.T"}}}
+2026-11-28 01:15:56,694 - ERROR - $6173.T: No data found, symbol may be delisted
+2026-11-28 01:16:23,420 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 6197.T"}}}
+2026-11-28 01:16:23,874 - ERROR - $6197.T: No data found, symbol may be delisted
+2026-11-28 01:16:29,445 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 6201.T"}}}
+2026-11-28 01:16:29,876 - ERROR - $6201.T: No data found, symbol may be delisted
+2026-11-28 01:16:35,525 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 6210.T"}}}
+2026-11-28 01:16:35,962 - ERROR - $6210.T: No data found, symbol may be delisted
+2026-11-28 01:17:10,377 - INFO - 進捗: 100/1000 銘柄処理済み
+2026-11-28 01:17:49,370 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 6293.T"}}}
+2026-11-28 01:17:49,873 - ERROR - $6293.T: No data found, symbol may be delisted
+2026-11-28 01:18:04,901 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 6312.T"}}}
+2026-11-28 01:18:05,486 - ERROR - $6312.T: No data found, symbol may be delisted
+2026-11-28 01:19:37,026 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 6403.T"}}}
+2026-11-28 01:19:37,472 - ERROR - $6403.T: No data found, symbol may be delisted
+2026-11-28 01:19:40,119 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 6406.T"}}}
+2026-11-28 01:19:40,654 - ERROR - $6406.T: No data found, symbol may be delisted
+2026-11-28 01:19:43,197 - INFO - 進捗: 200/1000 銘柄処理済み
+2026-11-28 01:20:48,850 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 6489.T"}}}
+2026-11-28 01:20:49,388 - ERROR - $6489.T: No data found, symbol may be delisted
+2026-11-28 01:21:38,288 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 6542.T"}}}
+2026-11-28 01:21:38,734 - ERROR - $6542.T: No data found, symbol may be delisted
+2026-11-28 01:22:07,041 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 6565.T"}}}
+2026-11-28 01:22:07,562 - ERROR - $6565.T: No data found, symbol may be delisted
+2026-11-28 01:22:14,452 - INFO - 進捗: 300/1000 銘柄処理済み
+2026-11-28 01:23:32,336 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 6670.T"}}}
+2026-11-28 01:23:32,754 - ERROR - $6670.T: No data found, symbol may be delisted
+2026-11-28 01:24:05,437 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 6734.T"}}}
+2026-11-28 01:24:05,920 - ERROR - $6734.T: No data found, symbol may be delisted
+2026-11-28 01:24:44,316 - INFO - 進捗: 400/1000 銘柄処理済み
+2026-11-28 01:26:16,820 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 6901.T"}}}
+2026-11-28 01:26:17,305 - ERROR - $6901.T: No data found, symbol may be delisted
+2026-11-28 01:27:00,253 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 6957.T"}}}
+2026-11-28 01:27:00,737 - ERROR - $6957.T: No data found, symbol may be delisted
+2026-11-28 01:27:17,128 - INFO - 進捗: 500/1000 銘柄処理済み
+2026-11-28 01:29:02,853 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 7088.T"}}}
+2026-11-28 01:29:03,323 - ERROR - $7088.T: No data found, symbol may be delisted
+2026-11-28 01:29:09,038 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 7092.T"}}}
+2026-11-28 01:29:09,477 - ERROR - $7092.T: No data found, symbol may be delisted
+2026-11-28 01:29:19,428 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 7105.T"}}}
+2026-11-28 01:29:19,998 - ERROR - $7105.T: No data found, symbol may be delisted
+2026-11-28 01:29:28,573 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 7116.T"}}}
+2026-11-28 01:29:29,189 - ERROR - $7116.T: No data found, symbol may be delisted
+2026-11-28 01:29:48,361 - INFO - 進捗: 600/1000 銘柄処理済み
+2026-11-28 01:30:32,923 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 7205.T"}}}
+2026-11-28 01:30:33,390 - ERROR - $7205.T: No data found, symbol may be delisted
+2026-11-28 01:30:55,905 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 7229.T"}}}
+2026-11-28 01:30:56,315 - ERROR - $7229.T: No data found, symbol may be delisted
+2026-11-28 01:31:15,318 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 7250.T"}}}
+2026-11-28 01:31:15,715 - ERROR - $7250.T: No data found, symbol may be delisted
+2026-11-28 01:32:07,018 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 7317.T"}}}
+2026-11-28 01:32:07,552 - ERROR - $7317.T: No data found, symbol may be delisted
+2026-11-28 01:32:18,960 - INFO - 進捗: 700/1000 銘柄処理済み
+2026-11-28 01:33:23,725 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 7420.T"}}}
+2026-11-28 01:33:24,153 - ERROR - $7420.T: No data found, symbol may be delisted
+2026-11-28 01:33:43,530 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 7445.T"}}}
+2026-11-28 01:33:44,159 - ERROR - $7445.T: No data found, symbol may be delisted
+2026-11-28 01:33:48,237 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 7450.T"}}}
+2026-11-28 01:33:48,729 - ERROR - $7450.T: No data found, symbol may be delisted
+2026-11-28 01:33:51,322 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 7455.T"}}}
+2026-11-28 01:33:51,823 - ERROR - $7455.T: No data found, symbol may be delisted
+2026-11-28 01:34:06,841 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 7467.T"}}}
+2026-11-28 01:34:07,450 - ERROR - $7467.T: No data found, symbol may be delisted
+2026-11-28 01:34:51,162 - INFO - 進捗: 800/1000 銘柄処理済み
+2026-11-28 01:35:10,947 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 75505
+2026-11-28 01:36:15,643 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 7635.T"}}}
+2026-11-28 01:36:16,154 - ERROR - $7635.T: No data found, symbol may be delisted
+2026-11-28 01:37:06,432 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 7718.T"}}}
+2026-11-28 01:37:06,887 - ERROR - $7718.T: No data found, symbol may be delisted
+2026-11-28 01:37:21,795 - INFO - 進捗: 900/1000 銘柄処理済み
+2026-11-28 01:37:27,837 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 7739.T"}}}
+2026-11-28 01:37:28,325 - ERROR - $7739.T: No data found, symbol may be delisted
+2026-11-28 01:38:31,456 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 7817.T"}}}
+2026-11-28 01:38:31,978 - ERROR - $7817.T: No data found, symbol may be delisted
+2026-11-28 01:39:53,346 - INFO - 進捗: 1000/1000 銘柄処理済み
+2026-11-28 01:39:53,419 - INFO - 📄 Part CSV出力: Export/20261128_3.csv
+2026-11-28 01:39:53,507 - INFO - 📊 結合CSV出力: Export/20261128_combined.csv
