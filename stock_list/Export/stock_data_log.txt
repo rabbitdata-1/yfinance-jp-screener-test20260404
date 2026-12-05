@@ -45630,3 +45630,190 @@
 2026-11-28 02:02:56,614 - ERROR - $9927.T: No data found, symbol may be delisted
 2026-11-28 02:03:58,315 - INFO - 📄 Part CSV出力: Export/20261128_4.csv
 2026-11-28 02:03:58,433 - INFO - 📊 結合CSV出力: Export/20261128_combined.csv
+2026-12-04 23:35:15,699 - INFO - yfinance version: 1.8.0
+2026-12-04 23:35:17,916 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 130A
+2026-12-04 23:35:23,296 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 135A
+2026-12-04 23:35:32,529 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 137A
+2026-12-04 23:35:43,646 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 138A
+2026-12-04 23:35:56,382 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 141A
+2026-12-04 23:36:01,961 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 142A
+2026-12-04 23:36:17,008 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 143A
+2026-12-04 23:36:27,881 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 145A
+2026-12-04 23:36:29,559 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 146A
+2026-12-04 23:36:31,345 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 147A
+2026-12-04 23:36:33,250 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 148A
+2026-12-04 23:36:36,800 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 149A
+2026-12-04 23:36:38,512 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 150A
+2026-12-04 23:36:50,589 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 151A
+2026-12-04 23:36:52,235 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 153A
+2026-12-04 23:36:54,191 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 155A
+2026-12-04 23:36:56,069 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 156A
+2026-12-04 23:36:58,023 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 157A
+2026-12-04 23:37:01,813 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 160A
+2026-12-04 23:37:07,284 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 166A
+2026-12-04 23:37:08,937 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 167A
+2026-12-04 23:37:10,686 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 168A
+2026-12-04 23:37:29,610 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 1726.T"}}}
+2026-12-04 23:37:30,587 - ERROR - $1726.T: No data found, symbol may be delisted
+2026-12-04 23:37:33,462 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 173A
+2026-12-04 23:37:37,391 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 175A
+2026-12-04 23:37:46,644 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 176A
+2026-12-04 23:37:46,813 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 176A.T"}}}
+2026-12-04 23:37:47,754 - ERROR - $176A.T: No data found, symbol may be delisted
+2026-12-04 23:37:50,884 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 1776.T"}}}
+2026-12-04 23:37:51,755 - ERROR - $1776.T: No data found, symbol may be delisted
+2026-12-04 23:37:52,755 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 177A
+2026-12-04 23:38:26,473 - INFO - 進捗: 100/1000 銘柄処理済み
+2026-12-04 23:38:48,346 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 1841.T"}}}
+2026-12-04 23:38:49,119 - ERROR - $1841.T: No data found, symbol may be delisted
+2026-12-04 23:38:55,491 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 184A
+2026-12-04 23:39:10,367 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 186A
+2026-12-04 23:39:37,812 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 189A
+2026-12-04 23:39:45,248 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 190A
+2026-12-04 23:40:01,035 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 192A
+2026-12-04 23:40:19,902 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 1948.T"}}}
+2026-12-04 23:40:20,679 - ERROR - $1948.T: No data found, symbol may be delisted
+2026-12-04 23:40:21,905 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 1949.T"}}}
+2026-12-04 23:40:22,740 - ERROR - $1949.T: No data found, symbol may be delisted
+2026-12-04 23:40:23,740 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 194A
+2026-12-04 23:40:33,026 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 195A
+2026-12-04 23:40:52,143 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 196A
+2026-12-04 23:41:01,531 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 197A
+2026-12-04 23:41:08,758 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 198A
+2026-12-04 23:41:25,352 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 202A
+2026-12-04 23:41:25,568 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 202A.T"}}}
+2026-12-04 23:41:26,617 - ERROR - $202A.T: No data found, symbol may be delisted
+2026-12-04 23:41:32,170 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 205A
+2026-12-04 23:41:36,005 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 206A
+2026-12-04 23:41:38,029 - INFO - 進捗: 200/1000 銘柄処理済み
+2026-12-04 23:41:38,029 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 208A
+2026-12-04 23:41:49,193 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 211A
+2026-12-04 23:42:00,000 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 212A
+2026-12-04 23:42:25,973 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 215A
+2026-12-04 23:42:30,211 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 2162.T"}}}
+2026-12-04 23:42:31,217 - ERROR - $2162.T: No data found, symbol may be delisted
+2026-12-04 23:42:47,789 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 2180.T"}}}
+2026-12-04 23:42:48,697 - ERROR - $2180.T: No data found, symbol may be delisted
+2026-12-04 23:42:57,174 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 218A
+2026-12-04 23:43:02,835 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 2196.T"}}}
+2026-12-04 23:43:04,085 - ERROR - $2196.T: No data found, symbol may be delisted
+2026-12-04 23:43:06,840 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 219A
+2026-12-04 23:43:19,820 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 220A
+2026-12-04 23:44:00,601 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 228A
+2026-12-04 23:44:45,452 - INFO - 進捗: 300/1000 銘柄処理済み
+2026-12-04 23:44:58,710 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 2344.T"}}}
+2026-12-04 23:44:59,511 - ERROR - $2344.T: No data found, symbol may be delisted
+2026-12-04 23:45:16,917 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 2374.T"}}}
+2026-12-04 23:45:17,686 - ERROR - $2374.T: No data found, symbol may be delisted
+2026-12-04 23:45:31,983 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 2389.T"}}}
+2026-12-04 23:45:32,801 - ERROR - $2389.T: No data found, symbol may be delisted
+2026-12-04 23:45:52,541 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 241A
+2026-12-04 23:46:19,639 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 244A
+2026-12-04 23:46:25,147 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 245A
+2026-12-04 23:46:34,390 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 246A
+2026-12-04 23:46:43,634 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 247A
+2026-12-04 23:47:00,594 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 248A
+2026-12-04 23:47:19,288 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 250A
+2026-12-04 23:47:25,039 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 253A
+2026-12-04 23:47:27,070 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 2540.T"}}}
+2026-12-04 23:47:27,848 - ERROR - $2540.T: No data found, symbol may be delisted
+2026-12-04 23:47:28,848 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 254A
+2026-12-04 23:47:30,732 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 255A
+2026-12-04 23:47:32,499 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 256A
+2026-12-04 23:47:48,787 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 25935
+2026-12-04 23:47:54,613 - INFO - 進捗: 400/1000 銘柄処理済み
+2026-12-04 23:48:03,278 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 261A
+2026-12-04 23:48:05,168 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 262A
+2026-12-04 23:48:07,223 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 264A
+2026-12-04 23:48:19,289 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 265A
+2026-12-04 23:48:44,949 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 2686.T"}}}
+2026-12-04 23:48:45,751 - ERROR - $2686.T: No data found, symbol may be delisted
+2026-12-04 23:48:50,375 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 268A
+2026-12-04 23:48:52,538 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 2692.T"}}}
+2026-12-04 23:48:53,397 - ERROR - $2692.T: No data found, symbol may be delisted
+2026-12-04 23:49:01,793 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 269A
+2026-12-04 23:49:30,418 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 2743.T"}}}
+2026-12-04 23:49:31,515 - ERROR - $2743.T: No data found, symbol may be delisted
+2026-12-04 23:49:36,611 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 274A
+2026-12-04 23:49:49,834 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 2763.T"}}}
+2026-12-04 23:49:50,717 - ERROR - $2763.T: No data found, symbol may be delisted
+2026-12-04 23:49:59,133 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 276A
+2026-12-04 23:50:04,658 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 277A
+2026-12-04 23:50:15,720 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 278A
+2026-12-04 23:50:40,224 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 280A
+2026-12-04 23:50:57,469 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 281A
+2026-12-04 23:51:02,958 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 285A
+2026-12-04 23:51:04,941 - INFO - 進捗: 500/1000 銘柄処理済み
+2026-12-04 23:51:04,941 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 286A
+2026-12-04 23:51:18,168 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 287A
+2026-12-04 23:51:25,316 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 288A
+2026-12-04 23:51:42,145 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 290A
+2026-12-04 23:51:57,291 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 291A
+2026-12-04 23:52:29,755 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 296A
+2026-12-04 23:52:37,143 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 297A
+2026-12-04 23:52:49,574 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 298A
+2026-12-04 23:53:00,062 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 299A
+2026-12-04 23:53:08,926 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 300A
+2026-12-04 23:53:23,830 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 302A
+2026-12-04 23:53:37,509 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 303A
+2026-12-04 23:53:51,658 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 304A
+2026-12-04 23:54:10,275 - INFO - 進捗: 600/1000 銘柄処理済み
+2026-12-04 23:54:24,633 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 3079.T"}}}
+2026-12-04 23:54:25,979 - ERROR - $3079.T: No data found, symbol may be delisted
+2026-12-04 23:54:47,035 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 3094.T"}}}
+2026-12-04 23:54:47,719 - ERROR - $3094.T: No data found, symbol may be delisted
+2026-12-04 23:56:53,520 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 3198.T"}}}
+2026-12-04 23:56:54,209 - ERROR - $3198.T: No data found, symbol may be delisted
+2026-12-04 23:56:57,008 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 319A
+2026-12-04 23:57:22,698 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 323A
+2026-12-04 23:57:24,325 - INFO - 進捗: 700/1000 銘柄処理済み
+2026-12-04 23:57:34,047 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 324A
+2026-12-04 23:57:38,273 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 325A
+2026-12-04 23:57:46,165 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 3271.T"}}}
+2026-12-04 23:57:46,892 - ERROR - $3271.T: No data found, symbol may be delisted
+2026-12-04 23:58:05,293 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 3294.T"}}}
+2026-12-04 23:58:06,056 - ERROR - $3294.T: No data found, symbol may be delisted
+2026-12-04 23:58:16,413 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 330A
+2026-12-04 23:58:21,940 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 331A
+2026-12-04 23:58:33,776 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 332A
+2026-12-04 23:58:39,173 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 334A
+2026-12-04 23:58:52,714 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 335A
+2026-12-04 23:58:58,149 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 336A
+2026-12-04 23:59:18,235 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 338A
+2026-12-04 23:59:33,761 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 339A
+2026-12-04 23:59:44,722 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 340A
+2026-12-04 23:59:53,668 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 341A
+2026-12-05 00:00:17,935 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 343A
+2026-12-05 00:00:32,963 - INFO - 進捗: 800/1000 銘柄処理済み
+2026-12-05 00:00:55,233 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 3480.T"}}}
+2026-12-05 00:00:55,952 - ERROR - $3480.T: No data found, symbol may be delisted
+2026-12-05 00:01:17,987 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 350A
+2026-12-05 00:01:27,830 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 3526.T"}}}
+2026-12-05 00:01:28,782 - ERROR - $3526.T: No data found, symbol may be delisted
+2026-12-05 00:01:31,614 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 352A
+2026-12-05 00:01:41,412 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 3541.T"}}}
+2026-12-05 00:01:42,478 - ERROR - $3541.T: No data found, symbol may be delisted
+2026-12-05 00:01:49,201 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 3546.T"}}}
+2026-12-05 00:01:50,239 - ERROR - $3546.T: No data found, symbol may be delisted
+2026-12-05 00:02:34,268 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 3593.T"}}}
+2026-12-05 00:02:35,787 - ERROR - $3593.T: No data found, symbol may be delisted
+2026-12-05 00:03:31,421 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 3655.T"}}}
+2026-12-05 00:03:32,277 - ERROR - $3655.T: No data found, symbol may be delisted
+2026-12-05 00:03:38,837 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 365A
+2026-12-05 00:03:44,218 - INFO - 進捗: 900/1000 銘柄処理済み
+2026-12-05 00:03:55,170 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 366A
+2026-12-05 00:03:57,121 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 3670.T"}}}
+2026-12-05 00:03:57,881 - ERROR - $3670.T: No data found, symbol may be delisted
+2026-12-05 00:04:13,372 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 367A
+2026-12-05 00:04:17,256 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 3681.T"}}}
+2026-12-05 00:04:18,216 - ERROR - $3681.T: No data found, symbol may be delisted
+2026-12-05 00:04:26,455 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 368A
+2026-12-05 00:04:42,988 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 369A
+2026-12-05 00:04:57,569 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 372A
+2026-12-05 00:05:01,925 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 373A
+2026-12-05 00:05:43,447 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 3787.T"}}}
+2026-12-05 00:05:44,268 - ERROR - $3787.T: No data found, symbol may be delisted
+2026-12-05 00:05:47,260 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 378A
+2026-12-05 00:06:49,055 - INFO - 進捗: 1000/1000 銘柄処理済み
+2026-12-05 00:06:49,094 - INFO - 📄 Part CSV出力: Export/20261205_1.csv
+2026-12-05 00:06:49,114 - INFO - 📊 結合CSV出力: Export/20261205_combined.csv
