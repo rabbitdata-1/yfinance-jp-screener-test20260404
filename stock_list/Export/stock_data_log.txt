@@ -47638,3 +47638,123 @@
 2027-01-01 23:01:53,288 - INFO - 進捗: 1000/1000 銘柄処理済み
 2027-01-01 23:01:53,363 - INFO - 📄 Part CSV出力: Export/20270101_1.csv
 2027-01-01 23:01:53,412 - INFO - 📊 結合CSV出力: Export/20270101_combined.csv
+2027-01-01 23:03:07,180 - INFO - yfinance version: 1.9.0
+2027-01-01 23:03:08,127 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 3856.T"}}}
+2027-01-01 23:03:09,426 - ERROR - $3856.T: No data found, symbol may be delisted
+2027-01-01 23:03:21,568 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 386A
+2027-01-01 23:03:28,076 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 387A
+2027-01-01 23:03:45,711 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 3902.T"}}}
+2027-01-01 23:03:46,842 - ERROR - $3902.T: No data found, symbol may be delisted
+2027-01-01 23:04:28,225 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 3924.T"}}}
+2027-01-01 23:04:29,401 - ERROR - $3924.T: No data found, symbol may be delisted
+2027-01-01 23:05:30,486 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 3961.T"}}}
+2027-01-01 23:05:31,684 - ERROR - $3961.T: No data found, symbol may be delisted
+2027-01-01 23:06:42,737 - INFO - 進捗: 100/1000 銘柄処理済み
+2027-01-01 23:07:08,181 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 402A
+2027-01-01 23:08:18,890 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 407A
+2027-01-01 23:08:21,188 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 4080.T"}}}
+2027-01-01 23:08:22,568 - ERROR - $4080.T: No data found, symbol may be delisted
+2027-01-01 23:08:44,949 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 409A
+2027-01-01 23:08:55,784 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 410A
+2027-01-01 23:09:17,260 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 414A
+2027-01-01 23:09:21,560 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 415A
+2027-01-01 23:09:33,946 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 416A
+2027-01-01 23:09:38,312 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 4171.T"}}}
+2027-01-01 23:09:39,608 - ERROR - $4171.T: No data found, symbol may be delisted
+2027-01-01 23:09:55,450 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 417A
+2027-01-01 23:10:16,235 - INFO - 進捗: 200/1000 銘柄処理済み
+2027-01-01 23:10:45,779 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 421A
+2027-01-01 23:11:11,702 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 423A
+2027-01-01 23:12:12,999 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 428A
+2027-01-01 23:12:20,986 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 429A
+2027-01-01 23:12:31,862 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 4316.T"}}}
+2027-01-01 23:12:33,030 - ERROR - $4316.T: No data found, symbol may be delisted
+2027-01-01 23:12:38,238 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 431A
+2027-01-01 23:12:51,048 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 4333.T"}}}
+2027-01-01 23:12:52,135 - ERROR - $4333.T: No data found, symbol may be delisted
+2027-01-01 23:13:29,474 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 4367.T"}}}
+2027-01-01 23:13:30,640 - ERROR - $4367.T: No data found, symbol may be delisted
+2027-01-01 23:13:36,128 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 436A
+2027-01-01 23:13:48,676 - INFO - 進捗: 300/1000 銘柄処理済み
+2027-01-01 23:14:06,231 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 4384.T"}}}
+2027-01-01 23:14:07,438 - ERROR - $4384.T: No data found, symbol may be delisted
+2027-01-01 23:14:18,949 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 438A
+2027-01-01 23:15:09,750 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 441A
+2027-01-01 23:15:28,873 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 442A
+2027-01-01 23:16:09,722 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 4449.T"}}}
+2027-01-01 23:16:11,080 - ERROR - $4449.T: No data found, symbol may be delisted
+2027-01-01 23:16:26,897 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 446A
+2027-01-01 23:17:07,525 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 4494.T"}}}
+2027-01-01 23:17:08,899 - ERROR - $4494.T: No data found, symbol may be delisted
+2027-01-01 23:17:22,603 - INFO - 進捗: 400/1000 銘柄処理済み
+2027-01-01 23:17:46,468 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 4530.T"}}}
+2027-01-01 23:17:47,956 - ERROR - $4530.T: No data found, symbol may be delisted
+2027-01-01 23:18:19,516 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 4556.T"}}}
+2027-01-01 23:18:20,878 - ERROR - $4556.T: No data found, symbol may be delisted
+2027-01-01 23:18:36,585 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 456A
+2027-01-01 23:19:28,574 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 460A
+2027-01-01 23:20:03,909 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 462A
+2027-01-01 23:20:14,136 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 463A
+2027-01-01 23:20:24,805 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 464A
+2027-01-01 23:20:35,643 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 4659.T"}}}
+2027-01-01 23:20:36,844 - ERROR - $4659.T: No data found, symbol may be delisted
+2027-01-01 23:20:57,333 - INFO - 進捗: 500/1000 銘柄処理済み
+2027-01-01 23:21:20,752 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 4690.T"}}}
+2027-01-01 23:21:22,227 - ERROR - $4690.T: No data found, symbol may be delisted
+2027-01-01 23:21:27,259 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 469A
+2027-01-01 23:21:48,446 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 471A
+2027-01-01 23:21:59,350 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 472A
+2027-01-01 23:22:12,454 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 4745.T"}}}
+2027-01-01 23:22:13,796 - ERROR - $4745.T: No data found, symbol may be delisted
+2027-01-01 23:22:28,015 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 475A
+2027-01-01 23:22:49,260 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 476A
+2027-01-01 23:22:59,703 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 477A
+2027-01-01 23:23:05,890 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 478A
+2027-01-01 23:23:10,011 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 479A
+2027-01-01 23:23:12,268 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 4800.T"}}}
+2027-01-01 23:23:13,349 - ERROR - $4800.T: No data found, symbol may be delisted
+2027-01-01 23:23:18,521 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 480A
+2027-01-01 23:23:52,155 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 483A
+2027-01-01 23:24:05,038 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 485A
+2027-01-01 23:24:30,740 - INFO - 進捗: 600/1000 銘柄処理済み
+2027-01-01 23:24:52,236 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 4917.T"}}}
+2027-01-01 23:24:53,260 - ERROR - $4917.T: No data found, symbol may be delisted
+2027-01-01 23:25:35,969 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 4957.T"}}}
+2027-01-01 23:25:37,055 - ERROR - $4957.T: No data found, symbol may be delisted
+2027-01-01 23:25:57,223 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 4974.T"}}}
+2027-01-01 23:25:58,444 - ERROR - $4974.T: No data found, symbol may be delisted
+2027-01-01 23:26:37,598 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 5017.T"}}}
+2027-01-01 23:26:38,848 - ERROR - $5017.T: No data found, symbol may be delisted
+2027-01-01 23:27:19,929 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 50765
+2027-01-01 23:27:28,794 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 5103.T"}}}
+2027-01-01 23:27:30,120 - ERROR - $5103.T: No data found, symbol may be delisted
+2027-01-01 23:28:04,968 - INFO - 進捗: 700/1000 銘柄処理済み
+2027-01-01 23:28:22,349 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 5191.T"}}}
+2027-01-01 23:28:23,536 - ERROR - $5191.T: No data found, symbol may be delisted
+2027-01-01 23:29:27,973 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 5259.T"}}}
+2027-01-01 23:29:29,091 - ERROR - $5259.T: No data found, symbol may be delisted
+2027-01-01 23:30:27,682 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 5352.T"}}}
+2027-01-01 23:30:29,015 - ERROR - $5352.T: No data found, symbol may be delisted
+2027-01-01 23:30:49,949 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 5386.T"}}}
+2027-01-01 23:30:51,101 - ERROR - $5386.T: No data found, symbol may be delisted
+2027-01-01 23:31:35,642 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 5476.T"}}}
+2027-01-01 23:31:36,709 - ERROR - $5476.T: No data found, symbol may be delisted
+2027-01-01 23:31:39,877 - INFO - 進捗: 800/1000 銘柄処理済み
+2027-01-01 23:31:42,481 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 5484.T"}}}
+2027-01-01 23:31:43,681 - ERROR - $5484.T: No data found, symbol may be delisted
+2027-01-01 23:32:37,205 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 5596.T"}}}
+2027-01-01 23:32:38,588 - ERROR - $5596.T: No data found, symbol may be delisted
+2027-01-01 23:33:11,609 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 5660.T"}}}
+2027-01-01 23:33:13,003 - ERROR - $5660.T: No data found, symbol may be delisted
+2027-01-01 23:33:48,440 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 5727.T"}}}
+2027-01-01 23:33:49,747 - ERROR - $5727.T: No data found, symbol may be delisted
+2027-01-01 23:34:43,591 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 5856.T"}}}
+2027-01-01 23:34:44,748 - ERROR - $5856.T: No data found, symbol may be delisted
+2027-01-01 23:35:12,848 - INFO - 進捗: 900/1000 銘柄処理済み
+2027-01-01 23:35:19,824 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 5903.T"}}}
+2027-01-01 23:35:21,127 - ERROR - $5903.T: No data found, symbol may be delisted
+2027-01-01 23:38:29,921 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 6060.T"}}}
+2027-01-01 23:38:31,013 - ERROR - $6060.T: No data found, symbol may be delisted
+2027-01-01 23:38:46,606 - INFO - 進捗: 1000/1000 銘柄処理済み
+2027-01-01 23:38:46,644 - INFO - 📄 Part CSV出力: Export/20270101_2.csv
+2027-01-01 23:38:46,707 - INFO - 📊 結合CSV出力: Export/20270101_combined.csv
