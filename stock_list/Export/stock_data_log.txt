@@ -47856,3 +47856,58 @@
 2027-01-02 00:08:52,753 - INFO - 進捗: 1000/1000 銘柄処理済み
 2027-01-02 00:08:52,806 - INFO - 📄 Part CSV出力: Export/20270102_3.csv
 2027-01-02 00:08:52,834 - INFO - 📊 結合CSV出力: Export/20270102_combined.csv
+2027-01-02 00:10:10,486 - INFO - yfinance version: 1.9.0
+2027-01-02 00:10:23,545 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 7922.T"}}}
+2027-01-02 00:10:24,266 - ERROR - $7922.T: No data found, symbol may be delisted
+2027-01-02 00:10:25,421 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 7923.T"}}}
+2027-01-02 00:10:26,211 - ERROR - $7923.T: No data found, symbol may be delisted
+2027-01-02 00:10:27,371 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 7925.T"}}}
+2027-01-02 00:10:28,118 - ERROR - $7925.T: No data found, symbol may be delisted
+2027-01-02 00:10:43,424 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 7940.T"}}}
+2027-01-02 00:10:44,096 - ERROR - $7940.T: No data found, symbol may be delisted
+2027-01-02 00:10:50,391 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 7946.T"}}}
+2027-01-02 00:10:51,020 - ERROR - $7946.T: No data found, symbol may be delisted
+2027-01-02 00:11:32,812 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 7985.T"}}}
+2027-01-02 00:11:33,693 - ERROR - $7985.T: No data found, symbol may be delisted
+2027-01-02 00:11:51,869 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 7999.T"}}}
+2027-01-02 00:11:52,554 - ERROR - $7999.T: No data found, symbol may be delisted
+2027-01-02 00:13:08,583 - INFO - 進捗: 100/783 銘柄処理済み
+2027-01-02 00:14:27,345 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 8141.T"}}}
+2027-01-02 00:14:28,158 - ERROR - $8141.T: No data found, symbol may be delisted
+2027-01-02 00:15:20,569 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 8209.T"}}}
+2027-01-02 00:15:21,384 - ERROR - $8209.T: No data found, symbol may be delisted
+2027-01-02 00:16:11,616 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 8289.T"}}}
+2027-01-02 00:16:12,352 - ERROR - $8289.T: No data found, symbol may be delisted
+2027-01-02 00:16:15,198 - INFO - 進捗: 200/783 銘柄処理済み
+2027-01-02 00:17:40,052 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 8515.T"}}}
+2027-01-02 00:17:40,875 - ERROR - $8515.T: No data found, symbol may be delisted
+2027-01-02 00:19:08,313 - INFO - 進捗: 300/783 銘柄処理済み
+2027-01-02 00:22:01,183 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 9067.T"}}}
+2027-01-02 00:22:02,064 - ERROR - $9067.T: No data found, symbol may be delisted
+2027-01-02 00:22:04,716 - INFO - 進捗: 400/783 銘柄処理済み
+2027-01-02 00:23:06,994 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 92025
+2027-01-02 00:23:29,001 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 9223.T"}}}
+2027-01-02 00:23:29,727 - ERROR - $9223.T: No data found, symbol may be delisted
+2027-01-02 00:24:57,428 - INFO - 進捗: 500/783 銘柄処理済み
+2027-01-02 00:25:14,913 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 9338.T"}}}
+2027-01-02 00:25:15,612 - ERROR - $9338.T: No data found, symbol may be delisted
+2027-01-02 00:26:38,747 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 94345
+2027-01-02 00:26:40,332 - WARNING - 市場タイプを判定できませんでした（デフォルト: JP）: 94346
+2027-01-02 00:27:25,547 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 9508.T"}}}
+2027-01-02 00:27:26,235 - ERROR - $9508.T: No data found, symbol may be delisted
+2027-01-02 00:27:51,647 - INFO - 進捗: 600/783 銘柄処理済み
+2027-01-02 00:28:15,788 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 9600.T"}}}
+2027-01-02 00:28:16,480 - ERROR - $9600.T: No data found, symbol may be delisted
+2027-01-02 00:29:18,301 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 9691.T"}}}
+2027-01-02 00:29:18,938 - ERROR - $9691.T: No data found, symbol may be delisted
+2027-01-02 00:29:42,442 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 9719.T"}}}
+2027-01-02 00:29:43,074 - ERROR - $9719.T: No data found, symbol may be delisted
+2027-01-02 00:30:30,163 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 9776.T"}}}
+2027-01-02 00:30:31,023 - ERROR - $9776.T: No data found, symbol may be delisted
+2027-01-02 00:30:46,345 - INFO - 進捗: 700/783 銘柄処理済み
+2027-01-02 00:32:06,970 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 9914.T"}}}
+2027-01-02 00:32:07,728 - ERROR - $9914.T: No data found, symbol may be delisted
+2027-01-02 00:32:08,912 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 9927.T"}}}
+2027-01-02 00:32:09,568 - ERROR - $9927.T: No data found, symbol may be delisted
+2027-01-02 00:33:11,766 - INFO - 📄 Part CSV出力: Export/20270102_4.csv
+2027-01-02 00:33:11,805 - INFO - 📊 結合CSV出力: Export/20270102_combined.csv
